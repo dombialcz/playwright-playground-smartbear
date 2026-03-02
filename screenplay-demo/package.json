@@ -1,0 +1,21 @@
+{
+  "name": "screenplay-demo",
+  "version": "1.0.0",
+  "type": "commonjs",
+  "scripts": {
+    "test:ui": "npx playwright test --config playwright.config.ts --ui",
+    "test": "npx playwright test --config playwright.config.ts",
+    "playwright:install": "npx playwright install"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@serenity-js/assertions": "^3.36.0",
+    "@serenity-js/console-reporter": "^3.36.0",
+    "@serenity-js/core": "^3.36.0",
+    "@serenity-js/playwright": "^3.36.0",
+    "@serenity-js/playwright-test": "^3.36.0",
+    "@serenity-js/web": "^3.36.0",
+    "@types/node": "^25.0.3",
+    "typescript": "^5.9.3"
+  }
+}

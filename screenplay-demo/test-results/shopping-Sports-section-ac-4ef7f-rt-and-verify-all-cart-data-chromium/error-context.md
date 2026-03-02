@@ -1,0 +1,268 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - generic [ref=e4]:
+    - banner [ref=e5]:
+      - navigation [ref=e8]:
+        - navigation [ref=e9]:
+          - link "USD ($) " [ref=e11] [cursor=pointer]:
+            - /url: "#"
+            - text: USD ($)
+            - generic [ref=e12]: 
+        - navigation [ref=e13]:
+          - link "Contact us" [ref=e14] [cursor=pointer]:
+            - /url: /contactus
+          - link "Service " [ref=e17] [cursor=pointer]:
+            - /url: "#"
+            - text: Service
+            - generic [ref=e18]: 
+        - navigation
+        - navigation [ref=e19]:
+          - link " Log in" [ref=e21] [cursor=pointer]:
+            - /url: /login?returnUrl=%2Fcart
+            - generic [ref=e22]: 
+            - text: Log in
+      - generic [ref=e25]:
+        - generic [ref=e26]:
+          - link "SmartStore" [ref=e28] [cursor=pointer]:
+            - /url: /
+            - img "SmartStore" [ref=e29]
+          - generic [ref=e31]:
+            - textbox "What are you looking for?" [ref=e32]
+            - button "" [ref=e33] [cursor=pointer]:
+              - generic [ref=e34]: 
+        - generic [ref=e36]:
+          - text:  
+          - link " Compare Products" [ref=e38] [cursor=pointer]:
+            - /url: /compareproducts
+            - generic [ref=e40]: 
+            - generic [ref=e41]:
+              - text: Compare
+              - strong [ref=e42]: Products
+          - link " Wish List" [ref=e44] [cursor=pointer]:
+            - /url: /wishlist
+            - generic [ref=e46]: 
+            - generic [ref=e47]:
+              - text: Wish
+              - strong [ref=e48]: List
+          - link " 2 Shopping Basket" [ref=e50] [cursor=pointer]:
+            - /url: /cart
+            - generic [ref=e51]:
+              - generic [ref=e52]: 
+              - generic [ref=e53]: "2"
+            - generic [ref=e54]:
+              - text: Shopping
+              - strong [ref=e55]: Basket
+      - navigation [ref=e57]:
+        - generic [ref=e60]:
+          - text: 
+          - list [ref=e62]:
+            - listitem [ref=e63]:
+              - link "Books " [ref=e64] [cursor=pointer]:
+                - /url: /books
+            - listitem [ref=e65]:
+              - link "Furniture " [ref=e66] [cursor=pointer]:
+                - /url: /furniture
+            - listitem [ref=e67]:
+              - link "Sports " [ref=e68] [cursor=pointer]:
+                - /url: /sports
+            - listitem [ref=e69]:
+              - link "Gaming " [ref=e70] [cursor=pointer]:
+                - /url: /gaming
+            - listitem [ref=e71]:
+              - link "Watches" [ref=e72] [cursor=pointer]:
+                - /url: /watches
+            - listitem [ref=e73]:
+              - link "Gift Cards" [ref=e74] [cursor=pointer]:
+                - /url: /gift-cards
+          - text: 
+    - generic [ref=e76]:
+      - generic [ref=e77]:
+        - link " Cart" [ref=e79] [cursor=pointer]:
+          - /url: /cart
+          - generic [ref=e80]: 
+          - generic [ref=e81]: Cart
+        - link " Address" [ref=e83] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e84]: 
+          - generic [ref=e85]: Address
+        - link " Shipping" [ref=e87] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e88]: 
+          - generic [ref=e89]: Shipping
+        - link " Payment" [ref=e91] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e92]: 
+          - generic [ref=e93]: Payment
+        - link " Confirm" [ref=e95] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e96]: 
+          - generic [ref=e97]: Confirm
+        - link " Complete" [ref=e99] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e100]: 
+          - generic [ref=e101]: Complete
+      - generic [ref=e104]:
+        - heading "Shopping cart" [level=1] [ref=e106]
+        - generic [ref=e109]:
+          - generic [ref=e110]:
+            - generic [ref=e111]:
+              - generic [ref=e113]:
+                - generic [ref=e114]: Product(s)
+                - generic [ref=e115]: Price
+                - generic [ref=e116]: Qty.
+                - generic [ref=e117]: Total
+              - generic [ref=e119]:
+                - generic [ref=e121]:
+                  - img "Picture of Titleist Pro V1x" [ref=e123]
+                  - generic [ref=e124]:
+                    - link "Titleist Pro V1x" [ref=e125] [cursor=pointer]:
+                      - /url: /titleist-pro-v1x
+                    - generic [ref=e126]: Golf ball with high ball flight
+                    - generic [ref=e128]:
+                      - generic [ref=e129]: "Arrives:"
+                      - generic [ref=e131]: Wed, 11 - Fri, Mar 20
+                  - generic [ref=e133]:
+                    - link "×" [ref=e134] [cursor=pointer]:
+                      - /url: "#"
+                      - generic [ref=e135]: ×
+                    - link "" [ref=e136] [cursor=pointer]:
+                      - /url: "#"
+                      - generic [ref=e137]: 
+                - generic [ref=e138]: $2.10 excl tax
+                - generic [ref=e141]:
+                  - button "" [ref=e143] [cursor=pointer]:
+                    - generic [ref=e144]: 
+                  - textbox [ref=e145]: "3"
+                  - button "" [ref=e147] [cursor=pointer]:
+                    - generic [ref=e148]: 
+                - generic [ref=e149]: $4.20 excl tax
+              - img [ref=e154]
+            - generic [ref=e157]:
+              - generic [ref=e158]:
+                - generic [ref=e159]:
+                  - heading "I have a discount code " [level=5] [ref=e160] [cursor=pointer]
+                  - text: 
+                - generic [ref=e161]:
+                  - heading "I have a gift card " [level=5] [ref=e162] [cursor=pointer]
+                  - text: 
+                - generic [ref=e163]:
+                  - heading "Estimate shipping " [level=5] [ref=e164] [cursor=pointer]
+                  - text: 
+              - table [ref=e167]:
+                - rowgroup [ref=e168]:
+                  - 'row "Subtotal: $4.20 excl tax" [ref=e169]':
+                    - cell "Subtotal:" [ref=e170]
+                    - cell "$4.20 excl tax" [ref=e171]
+                  - 'row "Shipping: $0.00" [ref=e172]':
+                    - cell "Shipping:" [ref=e173]
+                    - cell "$0.00" [ref=e174]
+                  - 'row "Tax: $0.00" [ref=e175]':
+                    - cell "Tax:" [ref=e176]
+                    - cell "$0.00" [ref=e177]
+                  - 'row "Total: $4.20" [ref=e178]':
+                    - cell "Total:" [ref=e179]
+                    - cell "$4.20" [ref=e180]
+          - generic [ref=e181]:
+            - button " Continue shopping" [ref=e183] [cursor=pointer]:
+              - generic [ref=e184]: 
+              - text: Continue shopping
+            - button "Checkout " [ref=e188] [cursor=pointer]:
+              - text: Checkout
+              - generic [ref=e189]: 
+    - contentinfo [ref=e190]:
+      - generic [ref=e194]:
+        - link "" [ref=e195] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=e196]: 
+        - link "" [ref=e197] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=e198]: 
+        - link "" [ref=e199] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=e200]: 
+        - link "" [ref=e201] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=e202]: 
+        - link "" [ref=e203] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=e204]: 
+      - generic [ref=e207]:
+        - navigation [ref=e209]:
+          - heading "Informations" [level=4] [ref=e210]
+          - list [ref=e213]:
+            - listitem [ref=e214]:
+              - link "What's New" [ref=e215] [cursor=pointer]:
+                - /url: /newproducts
+            - listitem [ref=e216]:
+              - link "Recently viewed products" [ref=e217] [cursor=pointer]:
+                - /url: /recentlyviewedproducts
+            - listitem [ref=e218]:
+              - link "Compare products list" [ref=e219] [cursor=pointer]:
+                - /url: /compareproducts
+        - navigation [ref=e221]:
+          - heading "Service" [level=4] [ref=e222]:
+            - generic [ref=e223]: Service
+          - list [ref=e226]:
+            - listitem [ref=e227]:
+              - link "Contact us" [ref=e228] [cursor=pointer]:
+                - /url: /contactus
+            - listitem [ref=e229]:
+              - link "Blog" [ref=e230] [cursor=pointer]:
+                - /url: /blog
+            - listitem [ref=e231]:
+              - link "Shipping & Returns" [ref=e232] [cursor=pointer]:
+                - /url: /shippinginfo
+            - listitem [ref=e233]:
+              - link "Payment info" [ref=e234] [cursor=pointer]:
+                - /url: /paymentinfo
+        - navigation [ref=e236]:
+          - heading "Company" [level=4] [ref=e237]:
+            - generic [ref=e238]: Company
+          - list [ref=e241]:
+            - listitem [ref=e242]:
+              - link "About Us" [ref=e243] [cursor=pointer]:
+                - /url: /aboutus
+            - listitem [ref=e244]:
+              - link "Disclaimer" [ref=e245] [cursor=pointer]:
+                - /url: /disclaimer
+            - listitem [ref=e246]:
+              - link "Privacy" [ref=e247] [cursor=pointer]:
+                - /url: /privacyinfo
+            - listitem [ref=e248]:
+              - link "Conditions of use" [ref=e249] [cursor=pointer]:
+                - /url: /conditionsofuse
+        - generic [ref=e251]:
+          - heading "Subscribe to newsletters" [level=4] [ref=e252]
+          - generic [ref=e253]:
+            - generic [ref=e254]:
+              - generic [ref=e255]:
+                - textbox "Email" [ref=e256]
+                - generic [ref=e257]:
+                  - generic: 
+                - button "" [ref=e259] [cursor=pointer]:
+                  - generic [ref=e260]: 
+              - generic [ref=e262]:
+                - generic [ref=e263]:
+                  - radio "Subscribe" [checked] [ref=e264]
+                  - generic [ref=e266]: Subscribe
+                - generic [ref=e267]:
+                  - radio "Unsubscribe" [ref=e268]
+                  - generic [ref=e270]: Unsubscribe
+            - text: 
+      - generic [ref=e273]:
+        - generic [ref=e274]:
+          - text: "* All prices excl. VAT, plus"
+          - link "shipping" [ref=e275] [cursor=pointer]:
+            - /url: /shippinginfo
+        - generic [ref=e276]:
+          - link "Shopsoftware" [ref=e277] [cursor=pointer]:
+            - /url: https://www.smartstore.com/
+            - strong [ref=e278]: Shopsoftware
+          - text: by SmartStore AG © 2026
+        - generic [ref=e279]: Copyright © 2026 SmartStore. All rights reserved.
+  - link "" [ref=e280] [cursor=pointer]:
+    - /url: "#"
+    - generic [ref=e281]: 
+```
